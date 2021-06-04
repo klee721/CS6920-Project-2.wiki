@@ -21,3 +21,7 @@ o	Admin functionality:
 -  	 Adding/editing/deleting a question
 ### Environment
   Desktop application - Microsoft .NET (C#), Database -SQL
+
+### Elevator Pitch
+* https://www.youtube.com/watch?v=KyRSBUXrK8c
+
