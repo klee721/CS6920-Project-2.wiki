@@ -25,3 +25,5 @@ o	Admin functionality:
 ### Elevator Pitch
 * https://www.youtube.com/watch?v=KyRSBUXrK8c
 
+### Vision Statement
+Kiddie Cash Komprehension is a financial literacy desktop application that helps parents to teach kids about money management and prepare them for financial future through a series of entertaining trivia questions.
