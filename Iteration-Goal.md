@@ -1,5 +1,7 @@
 **Iteration 0:** Project overview, scope, pitch, vision statement, goals for iteration 1, mockups, user stories, schema, architecture, issue tracking, test questions, repository and project setup.
 
+Please note: specific tasks or feature implementations will be assigned and tracked under the "Issues" in Github 
+
 **Iteration 1:**
 •	Create and populate database/ DB Connection <br>
 •	Basic GUI to give player ability to answer questions <br>
