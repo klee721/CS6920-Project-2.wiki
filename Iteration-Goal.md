@@ -8,6 +8,10 @@
 •	.exe file <br>
 •	test as you go <br>
 
+Iteration 1 goal is to implement the following use cases: <br>
+Player User Stories - 1, 3 <br>
+Administrator User Stories - 1, 2, 4
+
 __________________________________________________________________________
 Draft plan
 
