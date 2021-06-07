@@ -2,7 +2,7 @@
 
 Please note: specific tasks or feature implementations will be assigned and tracked under the "Issues" in Github 
 
-**Iteration 1:**
+**Iteration 1:** <br>
 •	Create and populate database/ DB Connection <br>
 •	Basic GUI to give player ability to answer questions <br>
 •	Basic GUI for admin <br>
