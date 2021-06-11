@@ -11,6 +11,7 @@ Administrator User Stories:
 
 
 # Iteration 2
+
 Player User Stories:
 1) As a player, I want to be able to customize my game based on the category, age range, and the number of questions.
 2) As a player, I want to be able to select and submit an answer, then to see whether it was correct.
@@ -23,3 +24,7 @@ Administrator User Stories:
 
 
 # Iteration 3
+
+Player User Stories:   TBD
+Administrator User Stories:  TBD
+
