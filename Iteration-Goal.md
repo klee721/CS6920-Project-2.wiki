@@ -15,13 +15,13 @@ Player User Stories 1, 2 <br>
 Administrator User Stories  1 -3
 
 **Iteration 2:** <br>
-• Menu selection (ability for players to choose category and age range)
-• User stats/report
+• Menu selection (ability for players to choose category and age range) <br>
+• User stats/report <br>
 • Admin to view/add/remove questions <br>
 
 Iteration 1 goal is to implement the following use cases: <br>
 Player User Stories 1 - 4 <br>
-Administrator User Stories 1,2
+Administrator User Stories 1,2 <br>
 __________________________________________________________________________
 Draft plan
 
