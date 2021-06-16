@@ -11,11 +11,19 @@ Please note: specific tasks or feature implementations will be assigned and trac
 •	test as you go <br>
 
 Iteration 1 goal is to implement the following use cases: <br>
-Player User Stories - 1, 3 <br>
-Administrator User Stories - 1, 2, 4
+Player User Stories 1, 2 <br>
+Administrator User Stories  1 -3
 
+**Iteration 2:** <br>
+• Menu selection (ability for players to choose category and age range)
+• User stats/report
+• Admin to view/add/remove questions <br>
+
+Iteration 1 goal is to implement the following use cases: <br>
+Player User Stories 1 - 4 <br>
+Administrator User Stories 1,2
 __________________________________________________________________________
 Draft plan
 
-**Iteration 2:** Menu selection (ability for players to choose category and age range), user stats/report, Admin to add/remove questions <br>
+
 **Iteration 3:** Testing and Bug fixes, Improved design
