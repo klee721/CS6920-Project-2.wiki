@@ -18,6 +18,8 @@ Administrator User Stories  1 -3
 • Menu selection (ability for players to choose category and age range) <br>
 • User stats/report <br>
 • Admin to view/add/remove questions <br>
+• Generate a set of multiple choice questions (with correct answer), add them to the .xlsx spreadsheet
+
 
 Iteration 1 goal is to implement the following use cases: <br>
 Player User Stories 1 - 4 <br>
