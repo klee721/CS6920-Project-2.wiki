@@ -21,9 +21,9 @@ Administrator User Stories  1 -3
 • Generate a set of multiple choice questions (with correct answer), add them to the .xlsx spreadsheet
 
 
-Iteration 1 goal is to implement the following use cases: <br>
+Iteration 2 goal is to implement the following use cases: <br>
 Player User Stories 1 - 4 <br>
-Administrator User Stories 1,2 <br>
+Administrator User Stories 1, 2 <br>
 __________________________________________________________________________
 Draft plan
 
