@@ -5,12 +5,15 @@ Testing for the iteration 1 deliverable is limited to the delivered User Stories
 
 ## Automated Testing
 
-The automated testing suite for this iteration is limited to a model test set for the User and Question classes. Each suite 
+The automated testing suite for this iteration is limited to a model test set for the User and Question classes. Each suite tests each getter and setter for the Model elements. The Controller test suites test the Controller and associated parallel methods in the DAL class for expected DB query results. As of the Iteration 1 submission, all unit testing for the Iteration 1 version are in a passing state. 
 
 
 ## Manual/Usability Testing
 
-
+A full team regression testing pass was performed on the Iteration 1 submission build. Currently the bulk of functionality is in the login system, UI form navigation, and admin dashboard functionality. These systems were tested by the whole team, looking for issues and incorrect functionality. All collected issues were gathered and reported on 6/19 on the below Known Issues section 
 
 
 # Known Issues/Bugs
+* The User database table does not currently have a unique constraint on **Usernames**. This only exists on the backend and is prevented programmatically in the code. 
+
+
