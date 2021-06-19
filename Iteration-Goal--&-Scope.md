@@ -3,22 +3,24 @@
 Please note: specific tasks or feature implementations will be assigned and tracked under the "Issues" in Github 
 
 **Iteration 1:** <br>
-•	Create and populate database/ DB Connection <br>
-•	Basic GUI to give player ability to answer questions <br>
-•	Basic GUI for admin <br>
-•	User/Admin login with encrypted password <br>
-•	.exe file <br>
-•	test as you go <br>
+•	Create and populate database/ DB Connection [Siva]<br>
+•	Basic GUI to give player ability to answer questions [Kyle]<br>
+•	Basic GUI for admin [Sofiya] <br> 
+•	User/Admin login with encrypted password [Kyle]<br>
+•	.exe file [Siva] <br>
+•	test as you go [Sofiya/Kyle/Siva] <br>
 
 Iteration 1 goal is to implement the following use cases: <br>
 Player User Stories 1, 2 <br>
 Administrator User Stories  1 -3
 
 **Iteration 2:** <br>
-• Menu selection (ability for players to choose category and age range) <br>
-• User stats/report <br>
-• Admin to view/add/remove questions <br>
-• Generate a set of multiple choice questions (with correct answer), add them to the .xlsx spreadsheet
+• Menu selection (ability for players to choose category and age range)  [Kyle] <br>
+• User stats/report [Siva] <br> 
+• Admin to view/add/remove questions [Sofiya] <br>
+• Generate a set of multiple choice questions (with correct answer), add them to the .xlsx spreadsheet [Sofiya] <br>
+• Test as you go [Sofiya/Kyle/Siva] 
+
 
 
 Iteration 2 goal is to implement the following use cases: <br>
