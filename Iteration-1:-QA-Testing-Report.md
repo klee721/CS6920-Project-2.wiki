@@ -15,5 +15,6 @@ A full team regression testing pass was performed on the Iteration 1 submission 
 
 # Known Issues/Bugs
 * The User database table does not currently have a unique constraint on **Usernames**. This only exists on the backend and is prevented programmatically in the code. 
+* First and Last Name in the DB must not be unique.
 
 
