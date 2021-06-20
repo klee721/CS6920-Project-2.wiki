@@ -1,1 +1,1 @@
-[Sprint 1 Release](https://github.com/klee721/CS6920-Project-2/blob/master/Iteration_1_submission/FinancialQuiz.exe)
+[Sprint 1 Release](https://github.com/klee721/CS6920-Project-2/raw/master/Iteration_1_submission/FinancialQuiz.exe)
