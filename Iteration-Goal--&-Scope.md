@@ -19,7 +19,8 @@ Administrator User Stories  1 -3
 • User stats/report [Siva] <br> 
 • Admin to view/add/remove questions [Sofiya] <br>
 • Generate a set of multiple choice questions (with correct answer), add them to the .xlsx spreadsheet [Sofiya] <br>
-• Test as you go [Sofiya/Kyle/Siva] 
+• Test as you go [Sofiya/Kyle/Siva]
+* Create a system to tag questions as "favorite" [Sivanath/Kyle] 
 
 
 
