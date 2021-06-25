@@ -25,7 +25,7 @@ Administrator User Stories  1 -3
 
 
 Iteration 2 goal is to implement the following use cases: <br>
-Player User Stories 1 - 4 <br>
+Player User Stories 1 - 5 <br>
 Administrator User Stories 1, 2 <br>
 Resolve the identified issue (unique username, not the first and last name) <br>
 __________________________________________________________________________
