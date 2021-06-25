@@ -16,7 +16,8 @@ Player User Stories:
 1) As a player, I want to be able to customize my game based on the category, age range, and the number of questions.
 2) As a player, I want to be able to select and submit an answer, then to see whether it was correct.
 3) As a player, I want to be able to navigate to the next question.
-4) As a player, I want to be able to see my learning progress and overall stats. 
+4) As a player, I want to be able to see my learning progress and overall stats.
+5) As a player, I would like to tag questions as "favorites" to study on demand   
 
 Administrator User Stories:
 1) As an administrator, I want to add, view, update and delete the question content including the answers, categories and age range. If I entered incorrect information such as a wrong data format, a validation message should pop up. Otherwise, a confirmation message should be displayed.
