@@ -20,7 +20,7 @@ Administrator User Stories  1 -3
 • Admin to view/add/remove questions [Sofiya] <br>
 • Generate a set of multiple choice questions (with correct answer), add them to the .xlsx spreadsheet [Sofiya] <br>
 • Test as you go [Sofiya/Kyle/Siva] <br>
-• Create a system to tag questions as "favorite" [Sivanath/Kyle] 
+• Create scaffolding for a system to tag questions as "favorite" [Sivanath/Kyle] 
 
 
 
