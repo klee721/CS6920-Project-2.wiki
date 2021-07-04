@@ -20,13 +20,16 @@ Player User Stories:
 5) As a player, I would like to tag questions as "favorites" to study on demand   
 
 Administrator User Stories:
-1) As an administrator, I want to add, view, update and delete the question content including the answers, categories and age range. If I entered incorrect information such as a wrong data format, a validation message should pop up. Otherwise, a confirmation message should be displayed.
-2) As an administrator, I want to be able to search the question by id so that I can view the question information. If I entered incorrect information such as a wrong data format (or other field restrictions such as maximum length), a validation message should pop up. Otherwise, question information should be listed.
-
+1) As an administrator, I want to add, view, update and delete* the question content including the answers, categories and age range. If I entered incorrect information such as a wrong data format, a validation message should pop up. Otherwise, a confirmation message should be displayed.
+2) As an administrator, I want to be able to search the question by id so that I can view the question information. If I entered incorrect information such as a wrong data format (or other field restrictions such as maximum length), a validation message should pop up. Otherwise, question information should be listed.<br>
+*Moved to iteration 3
 
 # Iteration 3
 
 Player User Stories:   TBD
 
-Administrator User Stories:  TBD
+
+Administrator User Stories:
+1) As an administrator, I want to enable and disable the question content including the answers, categories and age range. 
+2)  As an administrator, I want to be able to add and update the question's explanation field. Confirmation message should be displayed.
 
