@@ -7,7 +7,7 @@
 
 ### Player User Stories: <br>
 1. Generated a custom quiz with selected parameters based on the category, age range, and the number of questions. <br>
-2. Structured and ensured a normal game flow so that the user is able to select and submit an answer, then to see whether it was correct, to navigate to the next question and complete the game. <br>
+2. Structured and ensured a normal game flow so that the user is able to select and submit an answer, to see whether it was correct, to navigate to the next question and complete the game. <br>
 3. Created a user status report with quiz progress. <br>
 4.  Added functionality to tag questions as "favorites".
 
