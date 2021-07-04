@@ -4,6 +4,9 @@
 
 ### Stored Procedures <br>
 - Created stored procedures for the User report and application flow.
+- Created stored procedures for the Initiating the Quiz.
+- Created stored procedures for getting the specific quiz question
+- Created stored procedures for updating the user answer for the specific quiz question
 
 ### Player User Stories: <br>
 1. Generated a custom quiz with selected parameters based on the category, age range, and the number of questions. <br>
