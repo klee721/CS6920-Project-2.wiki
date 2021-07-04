@@ -18,7 +18,7 @@
 - field validation <br>
 
 ### Addressed Issues
-- added a UNIQUE constraint for the username column; removed UNIQUE constraint from First and Last name; updated UI. <br>
+- added a UNIQUE constraint for the username column; removed UNIQUE constraint from the First and Last name; updated UI. <br>
 
 ### Application <br>
 - .exe file <br>
