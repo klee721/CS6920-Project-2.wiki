@@ -26,8 +26,11 @@ Administrator User Stories:
 
 # Iteration 3
 
-Player User Stories:   TBD
-
+Player User Stories:
+1) As a player, I want to be able to add, remove and review my saved questions for future study
+2) As a player, I want to be able to select up to 10 questions for a custom quiz
+3) As a player, I want to be able review my stats for a specific quiz once it's completed
+4) As a player, I want to be able to create a new user profile for myself
 
 Administrator User Stories:
 1) As an administrator, I want to enable and disable the question content including the answers, categories and age range. 
