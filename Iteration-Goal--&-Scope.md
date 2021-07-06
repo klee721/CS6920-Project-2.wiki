@@ -28,8 +28,10 @@ Iteration 2 goal is to implement the following use cases: <br>
 Player User Stories 1 - 5 <br>
 Administrator User Stories 1, 2 <br>
 Resolve the identified issue (unique username, not the first and last name) <br>
-__________________________________________________________________________
-Draft plan
 
 
-**Iteration 3:** Testing and Bug fixes, Improved design
+**Iteration 3:** <br>
+Player User Stories 1 - 4 <br>
+Administrator User Stories 1 - 2 <br>
+Improved design <br>
+Testing and Bug fixes <br>
