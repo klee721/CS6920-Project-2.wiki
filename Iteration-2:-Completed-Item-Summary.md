@@ -22,6 +22,8 @@
 
 ### Addressed Issues
 - added a UNIQUE constraint for the username column; removed UNIQUE constraint from the First and Last name; updated UI. <br>
+- for the age entry, only numbers are allowed to be entered when typing in the textbox <br>
+- password verification when creating the password
 
 ### Application <br>
 - .exe file <br>
