@@ -32,6 +32,6 @@ Resolve the identified issue (unique username, not the first and last name) <br>
 
 **Iteration 3:** <br>
 Player User Stories 1 - 4 <br>
-Administrator User Stories 1 - 2 <br>
+Administrator User Stories 1 - 3 <br>
 Improved design <br>
 Testing and Bug fixes <br>
