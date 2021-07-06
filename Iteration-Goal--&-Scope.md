@@ -17,7 +17,7 @@ Administrator User Stories  1 -3
 **Iteration 2:** <br>
 • Menu selection (ability for players to choose category and age range)  [Kyle] <br>
 • User stats/report [Siva] <br> 
-• Admin to view/add/remove questions [Sofiya] <br>
+• Admin to view/add/update questions [Sofiya] <br>
 • Generate a set of multiple choice questions (with correct answer), add them to the .xlsx spreadsheet [Sofiya] <br>
 • Test as you go [Sofiya/Kyle/Siva] <br>
 • Create scaffolding for a system to tag questions as "favorite" [Sivanath/Kyle] 
