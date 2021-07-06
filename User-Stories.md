@@ -35,5 +35,5 @@ Player User Stories:
 
 Administrator User Stories:
 1) As an administrator, I want to enable and disable the question content including the answers, categories and age range. 
-2)  As an administrator, I want to be able to add and update the question's explanation field. Confirmation message should be displayed.
-
+2) As an administrator, I want to be able to add and update the question's explanation field. Confirmation message should be displayed.
+3) As an administrator, I want to be sure that password meets secure password requirements.
