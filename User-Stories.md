@@ -37,9 +37,9 @@ Administrator User Stories:
 1) As an administrator, I want to enable and disable the question content including the answers, categories and age range. 
 2) As an administrator, I want to be able to add and update the question's explanation field. Confirmation message should be displayed.
 3) As an administrator, I want to be sure that password meets the secure password requirements:
-- At least one lower case letter,
-- At least one upper case letter,
-- At least special character,
+- At least one lower case letter
+- At least one upper case letter
+- At least special character
 - At least one number
 - At least 8 characters length
 4) As an administrator, I want to view the User Summary Report.
