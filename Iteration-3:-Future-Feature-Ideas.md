@@ -14,5 +14,5 @@ Currently user scores can be viewed only in the Admin panel for information purp
 As a player, I want to be able to create a new user profile for myself. User must be registered in order to play the game. Currently, only the admin has a capability of registering the new user.
 
 ## User Profile Page
-As a player, I want to be able to view my profile and adjust my information. Currently, only the admin has a capability of adjusting the existing user info.
+As a player, I want to be able to view my profile and adjust my information. Currently, only the admin has a capability of adjusting the existing user's info.
 
