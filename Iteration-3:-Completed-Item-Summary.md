@@ -28,6 +28,7 @@ Player User Stories:
 - fixed an issue with the report appearance <br>
 - for the age entry, only numbers are allowed to be entered when typing in the textbox <br>
 - password verification when creating/updating the password
+-  closing the application upon exiting the game, so the app doesn't run in the background
 
 ### Design
 - Updated the design of the application
