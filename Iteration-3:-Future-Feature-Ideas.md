@@ -1,11 +1,11 @@
 The following concepts are features that would be beneficial to the application in the future:
 
 * Upvote/downvote questions
-* * Users could click a thumbs up/down button to vote on if they like a question or not. Helpful questions with a high ratio could be selected for new quizzes at a higher rate
+Users could click a thumbs up/down button to vote on if they like a question or not. Helpful questions with a high ratio could be selected for new quizzes at a higher rate
 
 * Randomized question options
-* * Currently the question options are in a static position A-D. This would allow for some semblance of memorization with repeat study. A system to random the placement of these options would encourage conceptual learning instead of memorization
+Currently the question options are in a static position A-D. This would allow for some semblance of memorization with repeat study. A system to random the placement of these options would encourage conceptual learning instead of memorization
 
 * Score Leaderboards
-* * Currently user scores can be viewed only in the Admin panel for information purposes. An API call to a web based leaderboard could be a fun way to compare a user's stats against all other users in a given region, age group, etc
+Currently user scores can be viewed only in the Admin panel for information purposes. An API call to a web based leaderboard could be a fun way to compare a user's stats against all other users in a given region, age group, etc
 
