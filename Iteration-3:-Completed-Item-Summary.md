@@ -3,7 +3,7 @@
 - Added an additional table and fields to the DB on demand (the Favorites table).
 
 ### Stored Procedures <br>
-- Created a new stored procedure
+- Created a new stored procedure for the Favorites functionality
 - Modified the existing stored procedures 
 
 ### Player User Stories: <br>
