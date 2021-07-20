@@ -1,8 +1,5 @@
 The following concepts are features that would be beneficial to the application in the future:
 
-## Upvote/downvote questions
-Users could click a thumbs up/down button to vote on if they like a question or not. Helpful questions with a high ratio could be selected for new quizzes at a higher rate
-
 ## Randomization
 Currently the question options are in a static position A-D, and questions are pulled sequentially from the DB. To reach a more realistic state, both the order of the questions and the order of the options could be randomized.
 
