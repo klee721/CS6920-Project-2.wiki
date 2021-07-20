@@ -38,3 +38,7 @@ Player User Stories:
 ### Tests <br>
 - Model and Controller Tests <br>
 - Manual Tests <br>
+
+
+### Known Bugs 
+There are no known bugs for existing functionality
