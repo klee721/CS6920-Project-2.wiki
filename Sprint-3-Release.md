@@ -1,1 +1,1 @@
-[Sprint 3 Release](https://github.com/klee721/CS6920-Project-2/releases/tag/Iteration_3)
+[Sprint 3 Release](https://github.com/klee721/CS6920-Project-2/archive/refs/tags/Iteration_3.zip)
