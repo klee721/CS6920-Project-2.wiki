@@ -1,10 +1,13 @@
 ### Database <br>
 
 - Added an additional table and fields to the DB on demand (the Favorites table).
+- Added active flag to the questions table.
 
 ### Stored Procedures <br>
 - Created a new stored procedure for the Favorites functionality
-- Modified the existing stored procedures 
+- Created new procedure for the User Games Summary
+- Modified the existing stored procedure EndQuiz to end quiz with stats
+- modified the InsertQuizGameDetails procedure to take only active questions
 
 ### Player User Stories: <br>
 Player User Stories:
@@ -22,7 +25,7 @@ Player User Stories:
 - At least 8 characters length<br>
 2. As an administrator, I want to enable and disable the question content including the answers, categories and age range. Disabled questions don't show up in the game.<br>
 3. As an administrator, I want to be able to add and update the question's explanation field. Confirmation message should be displayed.<br>
-4. As an administrator, I want to view the User Summary Report.<br>
+4. As an administrator, I want to view the User Games Summary Report.<br>
 
 ### Addressed Issues
 - fixed an issue with the report appearance <br>
